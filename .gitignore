@@ -1,0 +1,36 @@
+# Secrets & environment files (never commit)
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node / Frontend / VitePress
+node_modules/
+dist/
+dist-ssr/
+*.local
+docs-site/docs/.vitepress/cache/
+docs-site/docs/.vitepress/dist/
+
+# Runtime uploaded files & local object storage
+service/storage/
+
+# IDE & OS metadata
+.idea/
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.log
