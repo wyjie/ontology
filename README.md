@@ -1,5 +1,7 @@
 # Enterprise Ontology Platform（多租户企业本体与 AI 编排平台）
 
+**简体中文** | [English](./README.en.md)
+
 面向多租户的企业级**动态本体建模、图谱混合检索、知识库 RAG、受控写回动作、MCP 开放协议与 LangGraph 智能编排平台**（设计理念参考 Palantir Foundry + AIP）。
 
 平台彻底采用 **元模型驱动（零硬编码）** 与 **`tenant_id` 强隔离** 架构，同一套底座即可承载研发质量管理、房产交易协作、工单运营、数字资产管理等任意行业场景，让业务数据既能被结构化治理，又能安全可控地被 AI Agent 读取与写回。
